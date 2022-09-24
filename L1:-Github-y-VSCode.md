@@ -1,0 +1,2 @@
+# Bitácora
+En está práctica configuramos VSCode, Git y Github para poder tener un repositorio en local y hacer commits a la nube y tener nuestros ficheros organizados. Previamente ya había utilizado las 3 herramientas por lo que fue sencillo el seguir las instrucciones y preparar el entorno de trabajo.
