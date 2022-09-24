@@ -1,1 +1,2 @@
-.
+# Bitácora
+Para esta sesión prácticamos sobre el uso de Markdown y la creación de Wikis. Tenía poca experiencia con Markdown y pude conocer el como dar distintos formatos y estilos al texto. Previamente tampóco había utilizado las Wikis de Github, por lo cual fue interesante conocer este apartado de documentación. Practique creando mi propia wiki y dandole formato a mis bitácoras y creando la bitácora del repositorio del proyecto.
