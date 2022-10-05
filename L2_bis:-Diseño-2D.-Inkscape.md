@@ -3,4 +3,4 @@ Para está práctica utilizamos el programa Inkscape para hacer diseños vectori
 ![](https://github.com/WalterHumphrey/Mecatronica-2022-2023/blob/main/L2_bis%20-%20Dise%C3%B1o%202D.%20Inkscape/robot.svg)
 
 Seguimos practicando, utilizando la técnica de calcado y el trazado de curvas de Bézier.
-![](https://github.com/WalterHumphrey/Mecatronica-2022-2023/blob/main/L2_bis%20-%20Dise%C3%B1o%202D.%20Inkscape/reichikita.svg)
+![](https://github.com/WalterHumphrey/Mecatronica-2022-2023/blob/main/L2_bis%20-%20Dise%C3%B1o%202D.%20Inkscape/reichikita.png)
