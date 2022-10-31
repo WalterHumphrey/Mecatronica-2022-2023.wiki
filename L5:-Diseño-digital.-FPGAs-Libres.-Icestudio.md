@@ -1,1 +1,1 @@
-.
+Recibimos una placa FPGA, instalamos la toolchain en Icestudio y probamos varios códigos de ejemplo. Después instalamos las colecciones de ceK, iceWires, iceIO, iceGates, iceMux, iceCoders, iceFF y Jedi.
