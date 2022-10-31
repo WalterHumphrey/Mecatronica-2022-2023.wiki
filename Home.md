@@ -13,6 +13,7 @@ Algúnos hobbys que tengo:
 * [L2_bis: Diseño 2D. Inkscape](https://github.com/WalterHumphrey/Mecatronica-2022-2023/wiki/L2_bis:-Dise%C3%B1o-2D.-Inkscape)
 * [L3: Diseño 3D. FreeCAD](https://github.com/WalterHumphrey/Mecatronica-2022-2023/wiki/L3:-Diseño-3D.-FreeCAD)
 * [L4: Diseño 3D. Croquis](https://github.com/WalterHumphrey/Mecatronica-2022-2023/wiki/L4:-Dise%C3%B1o-3D.-Croquis)
+* [L5: Diseño digital. FPGAs Libres. Icestudio](https://github.com/WalterHumphrey/Mecatronica-2022-2023/wiki/L5:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)
 
 
 ![](https://github.com/WalterHumphrey/Mecatronica-2022-2023/blob/main/Logo-urjc.png)
